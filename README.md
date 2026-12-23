@@ -24,14 +24,14 @@ When you're in **Chat B** (for example, figuring out optimal video specs for an 
 
 ### Option 1: Antigravity CLI
 ```bash
-agy plugin install https://github.com/xarv0/ask-chat
+agy plugin install https://github.com/aymq3/ask-chat
 ```
 
 ### Option 2: Manual install (Antigravity 2.0 / IDE)
 Clone or copy this folder into your global Antigravity plugins directory:
 
 ```bash
-git clone https://github.com/xarv0/ask-chat.git ~/.gemini/config/plugins/ask-chat
+git clone https://github.com/aymq3/ask-chat.git ~/.gemini/config/plugins/ask-chat
 ```
 
 Then **restart Antigravity** so the new plugin is discovered.
